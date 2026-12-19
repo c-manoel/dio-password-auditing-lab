@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Fri Dec 18 18:39:22 2026 as: /usr/lib/nmap/nmap --privileged -p 21 --script ftp-anon -oN evidence/ftp/ftp-anon-check.txt 192.168.100.235
+Nmap scan report for 192.168.100.235
+Host is up (0.00073s latency).
+
+PORT   STATE SERVICE
+21/tcp open  ftp
+|_ftp-anon: Anonymous FTP login allowed (FTP code 230)
+MAC Address: 52:54:00:16:26:14 (QEMU virtual NIC)
+
+# Nmap done at Fri Dec 18 18:39:27 2026 -- 1 IP address (1 host up) scanned in 4.67 seconds

@@ -1,0 +1,2 @@
+msfadmin
+usuario_teste

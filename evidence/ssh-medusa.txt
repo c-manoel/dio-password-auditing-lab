@@ -1,0 +1,3 @@
+# Medusa v.2.3 (2026-12-18 22:18:24)
+# medusa -h 192.168.100.235 -U wordlists/users.txt -P wordlists/passwords.txt -M ssh -t 1 -O evidence/ssh-medusa.txt 
+# Medusa has finished (2026-12-18 22:18:31).

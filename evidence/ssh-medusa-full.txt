@@ -1,0 +1,6 @@
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+2026-12-18 22:21:04 ACCOUNT CHECK: [ssh] Host: 192.168.100.235 (1 of 1, 0 complete) User: msfadmin (1 of 2, 0 complete) Password: senha_incorreta_01 (1 of 2 complete)
+2026-12-18 22:21:06 ACCOUNT CHECK: [ssh] Host: 192.168.100.235 (1 of 1, 0 complete) User: msfadmin (1 of 2, 0 complete) Password: senha_incorreta_02 (2 of 2 complete)
+2026-12-18 22:21:08 ACCOUNT CHECK: [ssh] Host: 192.168.100.235 (1 of 1, 0 complete) User: usuario_teste (2 of 2, 1 complete) Password: senha_incorreta_01 (1 of 2 complete)
+2026-12-18 22:21:10 ACCOUNT CHECK: [ssh] Host: 192.168.100.235 (1 of 1, 0 complete) User: usuario_teste (2 of 2, 1 complete) Password: senha_incorreta_02 (2 of 2 complete)
